@@ -1,5 +1,0 @@
-flask
-joblib
-pandas
-pymongo
-google-generativeai
